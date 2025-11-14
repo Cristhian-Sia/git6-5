@@ -1,0 +1,5 @@
+total 12
+drwxr-xr-x 3 cristhiansia cristhiansia 4096 Nov 14 15:39 ./
+drwxr-xr-x 7 cristhiansia cristhiansia 4096 Nov 14 15:33 ../
+drwxr-xr-x 7 cristhiansia cristhiansia 4096 Nov 14 15:33 .git/
+-rw-r--r-- 1 cristhiansia cristhiansia    0 Nov 14 15:39 f1.txt
